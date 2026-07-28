@@ -8,12 +8,12 @@
     "redis": "^2.7.1"
   },
   "devDependencies": {
-    "ava": "^0.21.0",
+    "ava": "^8.0.1",
     "ava-spec": "^1.1.0",
     "coveralls": "^2.11.2",
     "eslint": ">= 3",
     "lolex": "^2.0.0",
-    "nyc": "^11.0.3",
+    "nyc": "^18.0.0",
     "sandboxed-module": "^2.0.3",
     "sinon": "^2.3.8"
   },
